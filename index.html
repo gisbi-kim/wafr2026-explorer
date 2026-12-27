@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WAFR 2026 Paper Explorer · APRL DGIST</title>
+<meta name="description" content="Search the WAFR 2026 paper index by title, author or session, explore research trends and save a personal reading list.">
+<link rel="icon" href="avatar.png">
+<link rel="stylesheet" href="brand-theme.css">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap top">
+  <a class="brand" href="https://gisbi-kim.github.io/conference-explorers/"><img width="38" height="38" src="avatar.png" alt=""><span>APRL <small>Conference Explorers</small></span></a>
+  <nav><a href="https://gisbi-kim.github.io/conference-explorers/">All conferences</a><a href="https://algorithmic-robotics.org/program" target="_blank" rel="noopener">Official source ↗</a><a class="repo" href="https://github.com/gisbi-kim/wafr2026-explorer">GitHub ↗</a></nav>
+</div></header>
+<main class="wrap">
+  <section class="hero">
+    <svg id="art" aria-hidden="true" viewBox="0 0 620 220" preserveAspectRatio="none"></svg>
+    <div class="intro">
+      <div class="eyebrow">Algorithmic Robotics · PAPER EXPLORER</div>
+      <h1>WAFR <span>2026</span></h1>
+      <p class="date">June 15–17, 2026 · Oulu, Finland</p>
+    </div>
+    <div class="stats" id="stats"></div>
+  </section>
+  <div class="tabs" aria-label="Views">
+    <button data-tab="papers">Papers</button>
+    <button data-tab="sessions" hidden>Sessions</button>
+    <button data-tab="trends">Trends</button>
+    <button data-tab="saved">Saved <span id="saved">0</span></button>
+  </div>
+  <section class="toolbar">
+    <label class="search"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+      <input id="query" type="search" autocomplete="off" aria-label="Search papers" placeholder="Search titles, authors, sessions…">
+    </label>
+    <button class="btn" id="share">Copy link</button>
+    <button class="btn" id="csv">Export CSV</button>
+  </section>
+  <div class="layout">
+    <aside>
+      <div class="row"><h2>Filters</h2><button id="toggle" aria-expanded="false" aria-controls="filters">Show filters ＋</button><button class="link" id="clear">Reset</button></div>
+      <div id="filters"></div>
+      <div class="note"><strong>About this index</strong><p>All ten WAFR paper sessions. Times show session windows in Oulu. Author spellings follow each session page.</p> <a href="https://github.com/gisbi-kim/wafr2026-explorer#readme">Sources &amp; method ↗</a></div>
+    </aside>
+    <section class="content">
+      <div class="row summary">
+        <h2 id="total" aria-live="polite">Loading papers…</h2>
+        <select id="order" aria-label="Sort papers"><option value="">Programme order</option><option value="title">Title A–Z</option><option value="author">First author A–Z</option></select>
+      </div>
+      <div id="active"></div>
+      <div id="results"></div>
+      <div id="pages" class="row"></div>
+    </section>
+  </div>
+</main>
+<footer class="wrap"><a href="https://team-aprl.github.io/">APRL · DGIST ↗</a><span>WAFR 2026 · Public metadata · 27 Dec 2026</span></footer>
+<div role="status" id="toast" hidden></div>
+</body>
+</html>

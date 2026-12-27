@@ -1,0 +1,570 @@
+[
+  {
+    "id": "27",
+    "title": "Extracting Synthetic Sensors: A Study in Gap Navigation",
+    "authors": [
+      "Chengyuan Qian",
+      "Dylan A. Shell"
+    ],
+    "session": "Paper Session I",
+    "date": "2026-06-15",
+    "time": "09:15–10:09",
+    "url": "https://algorithmic-robotics.org/s1/"
+  },
+  {
+    "id": "60",
+    "title": "Gap-based Navigation Reinterpreted in Spaces of Half-Tangents",
+    "authors": [
+      "Chengyuan Qian",
+      "Dylan A. Shell"
+    ],
+    "session": "Paper Session I",
+    "date": "2026-06-15",
+    "time": "09:15–10:09",
+    "url": "https://algorithmic-robotics.org/s1/"
+  },
+  {
+    "id": "7",
+    "title": "Budget-Constrained Shortest Paths in Continuous Domains",
+    "authors": [
+      "Michal Lazar",
+      "Noa Agmon"
+    ],
+    "session": "Paper Session I",
+    "date": "2026-06-15",
+    "time": "09:15–10:09",
+    "url": "https://algorithmic-robotics.org/s1/"
+  },
+  {
+    "id": "19",
+    "title": "Scale-Invariant Sampling in Multi-Arm Bandit Motion Planning for Object Extraction",
+    "authors": [
+      "Servet B. Bayraktar",
+      "Andreas Orthey",
+      "Marc Toussaint"
+    ],
+    "session": "Paper Session II",
+    "date": "2026-06-15",
+    "time": "11:45–12:57",
+    "url": "https://algorithmic-robotics.org/s2/"
+  },
+  {
+    "id": "20",
+    "title": "Geometry-Aware Sampling-Based Motion Planning on Riemannian Manifolds",
+    "authors": [
+      "Phone Thiha Kyaw",
+      "Jonathan Kelly"
+    ],
+    "session": "Paper Session II",
+    "date": "2026-06-15",
+    "time": "11:45–12:57",
+    "url": "https://algorithmic-robotics.org/s2/"
+  },
+  {
+    "id": "66",
+    "title": "Shortcutting Revisited: Improved Sampling and Irreplaceable Optimality",
+    "authors": [
+      "Emil F. Awad",
+      "Hannah Erickson",
+      "Alexander J. LaValle",
+      "Nicoletta Prencipe",
+      "Basak Sakcak",
+      "Kalle G. Timperi",
+      "Steven M. LaValle"
+    ],
+    "session": "Paper Session II",
+    "date": "2026-06-15",
+    "time": "11:45–12:57",
+    "url": "https://algorithmic-robotics.org/s2/"
+  },
+  {
+    "id": "23",
+    "title": "Mixed Discrete and Continuous Planning using Shortest Walks in Graphs of Convex Sets",
+    "authors": [
+      "Savva Morozov",
+      "Tobia Marcucci",
+      "Bernhard Paus Graesdal",
+      "Alexandre Amice",
+      "Pablo Parrilo",
+      "Russ Tedrake"
+    ],
+    "session": "Paper Session II",
+    "date": "2026-06-15",
+    "time": "11:45–12:57",
+    "url": "https://algorithmic-robotics.org/s2/"
+  },
+  {
+    "id": "3",
+    "title": "Effective Game-Theoretic Motion Planning via Nested Search",
+    "authors": [
+      "Avishav Engle",
+      "Andrey Zhitnikov",
+      "Oren Salzman",
+      "Omer Ben-Porat",
+      "Kiril Solovey"
+    ],
+    "session": "Paper Session III",
+    "date": "2026-06-15",
+    "time": "14:00–15:30",
+    "url": "https://algorithmic-robotics.org/s3/"
+  },
+  {
+    "id": "51",
+    "title": "Scalable Multi-robot Motion Planning via Hierarchical Subproblem Expansion and Workspace Decomposition Refinement",
+    "authors": [
+      "Isaac Ngui",
+      "Courtney McBeth",
+      "James Motes",
+      "Marco Morales",
+      "Nancy Amato"
+    ],
+    "session": "Paper Session III",
+    "date": "2026-06-15",
+    "time": "14:00–15:30",
+    "url": "https://algorithmic-robotics.org/s3/"
+  },
+  {
+    "id": "59",
+    "title": "Scalable Multi-Agent Maze Traversal With Local Communication",
+    "authors": [
+      "Julian Rau",
+      "Jahir Argote-Gerald",
+      "Grace McFassel",
+      "Genki Miyauchi",
+      "Paul Trodden",
+      "Roderich Gross"
+    ],
+    "session": "Paper Session III",
+    "date": "2026-06-15",
+    "time": "14:00–15:30",
+    "url": "https://algorithmic-robotics.org/s3/"
+  },
+  {
+    "id": "72",
+    "title": "Complete, Scalable, and Robust Prioritized Planning for Multi-Robot Ordered Storage and Retrieval at Maximum Capacity",
+    "authors": [
+      "William Zhang",
+      "Tzvika Geft",
+      "Jingjin Yu",
+      "Kostas Bekris"
+    ],
+    "session": "Paper Session III",
+    "date": "2026-06-15",
+    "time": "14:00–15:30",
+    "url": "https://algorithmic-robotics.org/s3/"
+  },
+  {
+    "id": "67",
+    "title": "Minimalist Algorithms for Shape-Changing Robots in Densely Packed Swarms",
+    "authors": [
+      "Alexandra Nilles",
+      "Henry Boekhoff",
+      "Heather Jin Hee Kim",
+      "Julian Prieto",
+      "Elizabeth Garner",
+      "Kirstin Petersen"
+    ],
+    "session": "Paper Session III",
+    "date": "2026-06-15",
+    "time": "14:00–15:30",
+    "url": "https://algorithmic-robotics.org/s3/"
+  },
+  {
+    "id": "6",
+    "title": "Mind the Gap: Flexibility Analysis of Interlocking Rigid Structures",
+    "authors": [
+      "Zezhou Sun",
+      "Megha Venkatesam",
+      "Devin Balkcom",
+      "Emily Whiting"
+    ],
+    "session": "Paper Session IV",
+    "date": "2026-06-15",
+    "time": "16:00–17:30",
+    "url": "https://algorithmic-robotics.org/s4/"
+  },
+  {
+    "id": "28",
+    "title": "STAR-Filter: Efficient Convex Free-Space Approximation via Starshaped Set Filtering in Noisy Environments",
+    "authors": [
+      "Yuwei Wu",
+      "Yichen Zhao",
+      "Dexter Ong",
+      "Vijay Kumar"
+    ],
+    "session": "Paper Session IV",
+    "date": "2026-06-15",
+    "time": "16:00–17:30",
+    "url": "https://algorithmic-robotics.org/s4/"
+  },
+  {
+    "id": "35",
+    "title": "Manifold-Guided Motion Planning for Tight Assemblies",
+    "authors": [
+      "Dror Livnat",
+      "Michael Moshe Bilevich",
+      "Michal Kleinbort",
+      "Dan Halperin"
+    ],
+    "session": "Paper Session IV",
+    "date": "2026-06-15",
+    "time": "16:00–17:30",
+    "url": "https://algorithmic-robotics.org/s4/"
+  },
+  {
+    "id": "50",
+    "title": "Optimal Knock-Pick Planning for Tightly Packed Tabletop Blocks With Parallel Grippers",
+    "authors": [
+      "Hao Lu",
+      "Rahul Shome"
+    ],
+    "session": "Paper Session IV",
+    "date": "2026-06-15",
+    "time": "16:00–17:30",
+    "url": "https://algorithmic-robotics.org/s4/"
+  },
+  {
+    "id": "36",
+    "title": "WAP: Wavefront Arithmetic Propagation Algorithm and Implementation for Motion Planning Among Dynamic Obstacles",
+    "authors": [
+      "Shijie Bao",
+      "Shizhe Zhao",
+      "Zhongqiang Ren"
+    ],
+    "session": "Paper Session IV",
+    "date": "2026-06-15",
+    "time": "16:00–17:30",
+    "url": "https://algorithmic-robotics.org/s4/"
+  },
+  {
+    "id": "15",
+    "title": "Toward Learning POMDPs Beyond Full-Rank Actions and State Observability",
+    "authors": [
+      "Seiji Shaw",
+      "Travis Manderson",
+      "Chad Kessens",
+      "Nicholas Roy"
+    ],
+    "session": "Paper Session V",
+    "date": "2026-06-16",
+    "time": "09:00–10:12",
+    "url": "https://algorithmic-robotics.org/s5/"
+  },
+  {
+    "id": "40",
+    "title": "What a Fool Believes: Characterizing Plausible Environments from Weak Sensing Histories",
+    "authors": [
+      "Aral Köse",
+      "Vadim Weinstein",
+      "Steven LaValle"
+    ],
+    "session": "Paper Session V",
+    "date": "2026-06-16",
+    "time": "09:00–10:12",
+    "url": "https://algorithmic-robotics.org/s5/"
+  },
+  {
+    "id": "69",
+    "title": "Active Reward Machine Inference From Raw State Trajectories",
+    "authors": [
+      "Mohamad Louai Shehab",
+      "Antoine Aspeel",
+      "Necmiye Ozay"
+    ],
+    "session": "Paper Session V",
+    "date": "2026-06-16",
+    "time": "09:00–10:12",
+    "url": "https://algorithmic-robotics.org/s5/"
+  },
+  {
+    "id": "33",
+    "title": "Open-loop POMDP Simplification and Safe Skipping of Replanning with Formal Performance Guarantees",
+    "authors": [
+      "Da Kong",
+      "Vadim Indelman"
+    ],
+    "session": "Paper Session V",
+    "date": "2026-06-16",
+    "time": "09:00–10:12",
+    "url": "https://algorithmic-robotics.org/s5/"
+  },
+  {
+    "id": "2",
+    "title": "Judgelight: Trajectory-Level Post-Optimization for Multi-Agent Path Finding via Closed-Subwalk Collapsing",
+    "authors": [
+      "Yimin Tang",
+      "Sven Koenig",
+      "Erdem Bıyık"
+    ],
+    "session": "Paper Session VI",
+    "date": "2026-06-16",
+    "time": "11:45–12:57",
+    "url": "https://algorithmic-robotics.org/s6/"
+  },
+  {
+    "id": "12",
+    "title": "Game-Theoretic Autonomous Driving: A Graphs of Convex Sets Approach",
+    "authors": [
+      "Nikolaj Käfer",
+      "Ahmed Khalil",
+      "Edward Huynh",
+      "David Fridovich-Keil",
+      "Efstathios Bakolas"
+    ],
+    "session": "Paper Session VI",
+    "date": "2026-06-16",
+    "time": "11:45–12:57",
+    "url": "https://algorithmic-robotics.org/s6/"
+  },
+  {
+    "id": "17",
+    "title": "Wm-SPLITOUR: a Min-Max Weighted Multi-TSP Algorithm for Robotic Patrolling",
+    "authors": [
+      "Alex Bassot",
+      "Stefano Carpin",
+      "Nicola Basilico"
+    ],
+    "session": "Paper Session VI",
+    "date": "2026-06-16",
+    "time": "11:45–12:57",
+    "url": "https://algorithmic-robotics.org/s6/"
+  },
+  {
+    "id": "48",
+    "title": "Efficiently Solving Mixed-Hierarchy Games with Quasi-Policy Approximations",
+    "authors": [
+      "Hamzah Khan",
+      "Dong Ho Lee",
+      "Jingqi Li",
+      "Tianyu Qiu",
+      "Christian Ellis",
+      "Jesse Milzman",
+      "Wesley Suttle",
+      "David Fridovich-Keil"
+    ],
+    "session": "Paper Session VI",
+    "date": "2026-06-16",
+    "time": "11:45–12:57",
+    "url": "https://algorithmic-robotics.org/s6/"
+  },
+  {
+    "id": "45",
+    "title": "Composable Model-Free RL for Navigation with Input-Affine Systems",
+    "authors": [
+      "Xinhuan Sang",
+      "Abdelrahman Abdelgawad",
+      "Roberto Tron"
+    ],
+    "session": "Paper Session VII",
+    "date": "2026-06-16",
+    "time": "14:00–15:12",
+    "url": "https://algorithmic-robotics.org/s7/"
+  },
+  {
+    "id": "22",
+    "title": "Bayesian Networks for Path-Based Sensors: Gathering Information and Path Planning in Communication Denied Environments",
+    "authors": [
+      "Alkesh Kumar Srivastava",
+      "George Kontoudis",
+      "Donald Sofge",
+      "Michael Otte"
+    ],
+    "session": "Paper Session VII",
+    "date": "2026-06-16",
+    "time": "14:00–15:12",
+    "url": "https://algorithmic-robotics.org/s7/"
+  },
+  {
+    "id": "68",
+    "title": "Environmental-Computational Epistemic Agents: Observations for Optimal Decisions",
+    "authors": [
+      "Thong Quoc Huynh",
+      "Oren Salzman",
+      "Neil Dantam"
+    ],
+    "session": "Paper Session VII",
+    "date": "2026-06-16",
+    "time": "14:00–15:12",
+    "url": "https://algorithmic-robotics.org/s7/"
+  },
+  {
+    "id": "37",
+    "title": "Relating Reinforcement Learning to Dynamic Programming-Based Planning",
+    "authors": [
+      "Filip Georgiev",
+      "Kalle Timperi",
+      "Bașak Sakçak",
+      "Steven LaValle"
+    ],
+    "session": "Paper Session VII",
+    "date": "2026-06-16",
+    "time": "14:00–15:12",
+    "url": "https://algorithmic-robotics.org/s7/"
+  },
+  {
+    "id": "55",
+    "title": "Approximate Scalarizations with Application to Multi-Objective Path Planning",
+    "authors": [
+      "Nils Wilde",
+      "Dylan Shell"
+    ],
+    "session": "Paper Session VIII",
+    "date": "2026-06-17",
+    "time": "09:00–10:12",
+    "url": "https://algorithmic-robotics.org/s8/"
+  },
+  {
+    "id": "26",
+    "title": "Approximate Multi-Objective Search Under Rulebooks",
+    "authors": [
+      "Omar Muhammetkulyyev",
+      "Oren Salzman",
+      "Tichakorn Wongpiromsarn"
+    ],
+    "session": "Paper Session VIII",
+    "date": "2026-06-17",
+    "time": "09:00–10:12",
+    "url": "https://algorithmic-robotics.org/s8/"
+  },
+  {
+    "id": "4",
+    "title": "Sampling-Based Multi-Modal Multi-Robot Multi-Goal Path Planning",
+    "authors": [
+      "Valentin Noah Hartmann",
+      "Tirza Heinle",
+      "Yijiang Huang",
+      "Stelian Coros"
+    ],
+    "session": "Paper Session VIII",
+    "date": "2026-06-17",
+    "time": "09:00–10:12",
+    "url": "https://algorithmic-robotics.org/s8/"
+  },
+  {
+    "id": "18",
+    "title": "Lateral Reciprocal Collision Avoidance: A Probabilistic Social-Norm-Inspired Strategy for Deadlock-Free Multi-Robot Navigation",
+    "authors": [
+      "Siyi Lu",
+      "Sipu Ruan"
+    ],
+    "session": "Paper Session VIII",
+    "date": "2026-06-17",
+    "time": "09:00–10:12",
+    "url": "https://algorithmic-robotics.org/s8/"
+  },
+  {
+    "id": "58",
+    "title": "From Legible to Inscrutable Trajectories: (Il)legible Motion Planning Accounting for Multiple Observers",
+    "authors": [
+      "Ananya Yammanuru",
+      "Maria Lusardi",
+      "Nancy M. Amato",
+      "Katherine Driggs-Campbell"
+    ],
+    "session": "Paper Session IX",
+    "date": "2026-06-17",
+    "time": "14:00–15:30",
+    "url": "https://algorithmic-robotics.org/s9/"
+  },
+  {
+    "id": "70",
+    "title": "Corrigible Assistance in One Round: Pragmatic–Pedagogic Best Response",
+    "authors": [
+      "Elle Lazarski",
+      "Jaime Fisac"
+    ],
+    "session": "Paper Session IX",
+    "date": "2026-06-17",
+    "time": "14:00–15:30",
+    "url": "https://algorithmic-robotics.org/s9/"
+  },
+  {
+    "id": "11",
+    "title": "RichMap: A Reachability Map Balancing Precision, Efficiency, and Flexibility for Rich Robot Manipulation Tasks",
+    "authors": [
+      "Yupu Lu",
+      "Yuxiang Ma",
+      "Jia Pan"
+    ],
+    "session": "Paper Session IX",
+    "date": "2026-06-17",
+    "time": "14:00–15:30",
+    "url": "https://algorithmic-robotics.org/s9/"
+  },
+  {
+    "id": "21",
+    "title": "A Coordinate-Invariant Local Representation of Motion and Force Trajectories for Identification and Generalization Across Coordinate Systems",
+    "authors": [
+      "Arno Verduyn",
+      "Erwin Aertbeliën",
+      "Maxim Vochten",
+      "Joris De Schutter"
+    ],
+    "session": "Paper Session IX",
+    "date": "2026-06-17",
+    "time": "14:00–15:30",
+    "url": "https://algorithmic-robotics.org/s9/"
+  },
+  {
+    "id": "9",
+    "title": "Permissive Safety Through Trusted Inference: Verifying Belief-Space Neural Safety Filters for Assured Interactive Robotics",
+    "authors": [
+      "Haimin Hu"
+    ],
+    "session": "Paper Session IX",
+    "date": "2026-06-17",
+    "time": "14:00–15:30",
+    "url": "https://algorithmic-robotics.org/s9/"
+  },
+  {
+    "id": "32",
+    "title": "Offline Task Assistance Planning on a Graph – Theoretic and Algorithmic Foundations",
+    "authors": [
+      "Eitan Bloch",
+      "Oren Salzman"
+    ],
+    "session": "Paper Session X",
+    "date": "2026-06-17",
+    "time": "16:00–17:12",
+    "url": "https://algorithmic-robotics.org/s10/"
+  },
+  {
+    "id": "49",
+    "title": "Scalable Inspection Planning via Flow-based Mixed Integer Linear Programming",
+    "authors": [
+      "Adir Morgan",
+      "Kiril Solovey",
+      "Oren Salzman"
+    ],
+    "session": "Paper Session X",
+    "date": "2026-06-17",
+    "time": "16:00–17:12",
+    "url": "https://algorithmic-robotics.org/s10/"
+  },
+  {
+    "id": "64",
+    "title": "Accelerating Trajectory Optimization with Sobolev-Trained Diffusion Policies",
+    "authors": [
+      "Theotime Le Hellard",
+      "Franki Nguimatsia Tiofack",
+      "Quentin Le Lidec",
+      "Justin Carpentier"
+    ],
+    "session": "Paper Session X",
+    "date": "2026-06-17",
+    "time": "16:00–17:12",
+    "url": "https://algorithmic-robotics.org/s10/"
+  },
+  {
+    "id": "71",
+    "title": "Local Conformal Calibration of Dynamics Uncertainty from Semantic Images",
+    "authors": [
+      "Luis Marques",
+      "Dmitry Berenson"
+    ],
+    "session": "Paper Session X",
+    "date": "2026-06-17",
+    "time": "16:00–17:12",
+    "url": "https://algorithmic-robotics.org/s10/"
+  }
+]
