@@ -1,3 +1,21 @@
+
+let TLDRS={};
+function tldrBlock(p){
+  const t=TLDRS[String(p.id)];
+  if(!t||(!t[0]&&!t[1]))return "";
+  return `<div class="tldr-box"><span class="tldr-ko"><span class="tldr-badge">TL;DR</span>${esc(t[0]||t[1])}</span>${t[1]&&t[0]?`<span class="tldr-en">${esc(t[1])}</span>`:""}</div>`;
+}
+function loadTldrs(){
+  return fetch("tldrs.json").then(r=>r.ok?r.json():{}).then(d=>{
+    TLDRS=d||{};
+    for(const p of papers){
+      const t=TLDRS[String(p.id)];
+      if(t)p.search+=" "+normalize((t[0]||"")+" "+(t[1]||""));
+    }
+    render();
+  }).catch(()=>{});
+}
+
 "use strict";
 const $ = s => document.querySelector(s);
 const $$ = s => Array.from(document.querySelectorAll(s));
@@ -85,6 +103,7 @@ function paper(p){
   <button class="bookmark" data-save="${esc(p.id)}" aria-pressed="${isSaved}" aria-label="${isSaved?"Unsave":"Save"} paper ${esc(p.id)}"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4Z"/></svg></button>
   <h3>${esc(p.title)}</h3>
   <div class="authors">${authors}</div>
+  ${tldrBlock(p)}
   ${details?`<p class="details">${details}</p>`:""}
   ${tags?`<div class="tags">${tags}</div>`:""}
   <div class="bottom">${session?pick("session",p.session,session,"link"):"<span></span>"}${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">${p.url.includes("doi.org/")?"DOI":"Source"} ↗</a>`:""}</div>
@@ -205,5 +224,6 @@ async function start(){
   makeFilters();
   bind();
   render();
+  loadTldrs();
 }
 start().catch(err=>{$("#total").textContent="Could not load papers. Reload to try again.";console.error(err);});
